@@ -11,7 +11,13 @@ package org.example.model;
         }
 
 
-        public abstract void CalcularMulta(int diasATraso);
+        public abstract int CalcularMulta(int diasATraso);
 
-        
+        public int GetYear(){
+            return year;
+        }
+
+        public String GetName(){
+            return name;
+        }
     }

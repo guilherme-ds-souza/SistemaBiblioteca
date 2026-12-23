@@ -7,8 +7,8 @@ public class DVD extends Item implements Emprestavel{
     }
 
     @Override
-    public void CalcularMulta(int diasATraso) {
-        diasATraso = diasATraso * 4;
+    public int CalcularMulta(int diasATraso) {
+       return diasATraso = diasATraso * 4;
     }
 
     @Override

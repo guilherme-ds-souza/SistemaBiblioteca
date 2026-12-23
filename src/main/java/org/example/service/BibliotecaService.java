@@ -31,4 +31,17 @@ public class BibliotecaService {
     public void adicionarUsuario(String usuario) {
         usuarios.add(usuario);
     }
+
+    public List<Item> filtrarPorAno(){
+        return itens.stream().filter(item -> item.GetYear() > 2010).toList();
+
+    }
+
+    public List<String> listarTitulosMaiusculos(){
+        return itens.stream().map(item -> item.GetName().toUpperCase()).toList();
+    }
+
+    public Double calcularMediaAnos(){
+        return itens.stream().mapToInt(item -> item.GetYear()).average().orElse(0.0);
+    }
 }
